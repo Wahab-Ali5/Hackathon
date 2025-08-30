@@ -1,0 +1,66 @@
+
+.ali-1{
+    color: orange;
+}
+.ali-2>a:hover{
+    color: rgb(119, 152, 166);
+}
+.ali-3{
+    
+    width: 100%;
+    position: relative;
+    top: -150px;
+    left: -210px;
+}
+.fs-1-1{
+    font-size: 50px;
+}
+.fs-6-6{
+     font-size: 17px;
+}
+.ali-5{
+    width: 200px;
+    height: 200px;
+   background-color:gray ;
+   
+}
+.ali-0{
+    position: relative;
+    top: -100px;
+}
+.ali-8{
+    background-color: rgba(234, 233, 225,0.5);
+}
+.color{
+    color:orange;
+}
+.imgw{
+    width: 170px;
+    height: 350px;
+}
+.bgimg{
+background-image:linear-gradient(rgba(193, 213, 236, 0.5)), url(./bg_4.jpg);
+height: 400px;
+width: 100%;
+background-size:100% 400px;
+background-repeat: no-repeat;
+
+}
+.mig{
+    position: relative;
+    top: 100px;
+}
+.ali--{
+    width: 100px;
+    height: 100px;
+   background-color:rgb(222, 229, 199) ;
+  position: relative;
+  top: -50px;
+  left: 130px;
+}
+ul>li{
+    list-style-type:none;
+}
+.lcolor{
+height: 50px;
+}
